@@ -1,5 +1,5 @@
 # GENIE product version depenencies
 
-|---------------------------------------------|
-| Generator | Reweight | Comparisons | Tuning |
-|---------------------------------------------|
+
+| Generator     | Reweight      | Comparisons   | Tuning        |
+|---------------|---------------|---------------|---------------|
