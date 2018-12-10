@@ -1,1 +1,0 @@
-# GENIE product version depenencies
