@@ -89,3 +89,5 @@ genie v3_00_integrate_geant4 -q e17:prof
    |__g4surface v2_1_1
    |__g4tendl v1_3_2
 ```
+
+The INCL++ and Geant4 integrations are some version post v3_00_06, but not particularly recent (They're closer to v3_00_06 than current "master").
