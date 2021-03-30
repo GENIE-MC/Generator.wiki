@@ -1,4 +1,4 @@
-If you can access CVMFS you should be able to get a full stack (genie w/ incl++, and all its dependencies) via:
+If you can access CVMFS you should be able to get a full stack (genie w/ incl++, and all its dependencies).
 
 Currently one can only build GENIE with either INCL++ or Geant4 (i.e. G4Bertini) enabled due to potential conflicts.  INC++ requires a modified version of the INCL++ code. 
 Possible approach: 
