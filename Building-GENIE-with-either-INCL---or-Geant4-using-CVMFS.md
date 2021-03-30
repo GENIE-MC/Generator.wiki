@@ -10,6 +10,9 @@ source /cvmfs/fermilab.opensciencegrid.org/products/genie/bootstrap_genie_ups.sh
 # Set up INCL or GEANT4: 
 ```
 setup genie v3_00_integrate_inclxx -q e17:prof
+```
+or
+```
 setup genie v3_00_integrate_geant4 -q e17:prof
 ```
 
