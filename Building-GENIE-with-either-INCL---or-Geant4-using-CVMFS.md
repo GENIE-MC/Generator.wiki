@@ -94,3 +94,8 @@ genie v3_00_integrate_geant4 -q e17:prof
 ```
 
 The INCL++ and Geant4 integrations are some version post v3_00_06, but not particularly recent (They're closer to v3_00_06 than current "master").
+
+
+https://www.evernote.com/shard/s266/client/snv?noteGuid=6a11ae79-2619-46c8-b80c-26d193e66b61&noteKey=588e3863ca028980bcb438b93bd7718c&sn=https%3A%2F%2Fwww.evernote.com%2Fshard%2Fs266%2Fsh%2F6a11ae79-2619-46c8-b80c-26d193e66b61%2F588e3863ca028980bcb438b93bd7718c&title=Cleaning%2Bup%2Bthe%2BINCL%252B%252B%2Bcode%2Band%2Bmaking%2Ba%2Bpatch%2Bfile
+
+https://www.evernote.com/shard/s266/client/snv?noteGuid=944363cf-5530-459d-83f4-47fb0bc8c711&noteKey=aeeb0b77bec6770698854911e31ea870&sn=https%3A%2F%2Fwww.evernote.com%2Fshard%2Fs266%2Fsh%2F944363cf-5530-459d-83f4-47fb0bc8c711%2Faeeb0b77bec6770698854911e31ea870&title=Building%2BGENIE%2Bagainst%2BINCL%252B%252B
