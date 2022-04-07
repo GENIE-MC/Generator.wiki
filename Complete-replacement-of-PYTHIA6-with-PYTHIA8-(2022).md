@@ -30,9 +30,10 @@ The scope of this project is to interface GENIE with PYTHIA8, as a replacement t
  - All GENIE codes relying on PYTHIA6 should be maintained, as the PYTHIA6 dependency and support will not be dropped till GENIE v4.0.0
  - GENIE codes relying on PYTHIA6 should get a PYTHIA8 equivalent.
  - GENIE codes relying on PYTHIA6 should not give compilation issues, if a user opt to use PYTHIA8 and doesn't provide PYTHIA6. This implies that all PYTHIA6-specific codes are placed within an an #ifdef \_\_GENIE_PYTHIA6_ENABLED\_\_ #endif block. Similarly for codes that rely on PYTHIA8.
- - It should be possible for a user to build GENIE enabling a) only PYTHIA6, b) only PYTHIA8, and c) both PYTHIA6 and PYTHIA8.
+ - It should be possible for a user to build GENIE enabling any of a) only PYTHIA6, b) only PYTHIA8, or c) both PYTHIA6 and PYTHIA8.
  - The use of PYTHIA6 or PYTHIA8 should be decided at the level of XML configuration.
  - Configurations that rely on PYTHIA8 on a built with only PYTHIA6 enabled, should lead to an informative error message on dependencies and should exit graciously. Similarly, for configurations that rely on PYTHIA6 on a built with only PYTHIA8 enabled.
+ - Interchangeable codes that interface GENIE to either PYTHIA6 or PYTHIA8, must initialise PYTHIA with identical physics settings. Using equivalent PYTHIA6 and PYTHIA8 configurations, GENIE should generate identical (or nearly identical) predictions. Any visible difference will be considered as a showstopper, and its origin will have to be understood before further PYTHIA8 deployment.
 
 ## Schematic outline of program of work
 
