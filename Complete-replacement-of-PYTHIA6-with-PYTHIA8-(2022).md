@@ -12,6 +12,8 @@ In GENIE v3.0.0 GENIE was interfaced to PYTHIA8 within AGKY only. This required 
 
 The scope of this project is to interface GENIE with PYTHIA8, as a replacement to PYTHIA6, in all other locations in the code beyond the AGKY model.
 
+On completion, PYTHIA8 will be the default included in CMC configurations running out of the box. The PYTHIA6 dependency will become optional, but configurations will be kept and PYTHIA6 will be supported till the release of GENIE v4.0.0.
+
 ## Deliverables
 
 1.
