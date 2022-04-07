@@ -60,6 +60,10 @@ The following GENIE codes have dependencies on PYTHIA6
  - Physics/Hadronization/LeptoHadronization.h/.cxx: Alfonso?
 
 
+As part of this development, touch all relevant XML configurations and replace "Default" with more descriptive names.
+For clarity, labels of configuration for the top level hadronization or decay algorithms, such as AGKY2019 or AGCharm2022, 
+should include the version of PYTHIA (eg "YYYwPYTHIA6" or ""YYYwPYTHIA8"")
+
 
 ## Details on validation plan
 
