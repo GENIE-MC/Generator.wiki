@@ -62,6 +62,12 @@ The following GENIE codes have dependencies on PYTHIA6
 
 ## Documentation and publications
 
+N/A
+
 ## Anticipated review points
+
+ - Initial review of deliverables, requirements and plan for code restructing
+ - Code review and validation, after completion of restructuring of core ME simulation. 
+ - Code review and validation, after completion of restructuring of HEDIS extension (if done on a different timescale). 
 
 ## Dependencies with other projects
