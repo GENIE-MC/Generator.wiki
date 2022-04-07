@@ -63,6 +63,12 @@ The following GENIE codes have dependencies on PYTHIA6
 
 ## Details on validation plan
 
+ - Test compilation/builds with a) only PYTHIA6 enabled, b) only PYTHIA8 enabled, and c) both PYTHIA6 and PYTHIA8 enabled.
+ - For each build, make sure that GENIE/PYTHIA6 and GENIE/PYTHIA8 codes either a) run if the required dependency exists, or b) print informative message and exit graciously if the required dependency does not exist. 
+ - For each running configuration produce large (1M) event samples, with settings and model configurations that invoke PYTHIA more often than standard configurations, and monitor error messages, frequency of MC dead ends and frequency of rejected unphysical events. Compare against GENIE v3.2.0.
+- Compare distributions from similar runs between GENIE/PYTHIA6 codes in v3.2.0 and refactored GENIE/PYTHIA6 codes in the development branch.
+- Compare distributions from similar runs between GENIE/PYTHIA6 and GENIE/PYTHIA8 codes in the development branch.
+
 ## Documentation and publications
 
 N/A
