@@ -39,22 +39,23 @@ The scope of this project is to interface GENIE with PYTHIA8, as a replacement t
 
 The following GENIE codes have dependencies on PYTHIA6
 
- - Framework/Numerical/RandomGen.h/.cxx
-
  - Physics/Hadronization/Pythia6Hadro2019.h/.cxx: 
    **Ignore**. This was handled in the previous refactoring and PYTHIA8 ready, There is an equivalent Pythia8Hadro2019, and PYTHIA6-specific calls in this class are within an #ifdef \_\_GENIE_PYTHIA6_ENABLED\_\_ #endif block
 
- - Physics/Decay/PythiaDecayer.h/.cxx
+ - Framework/Numerical/RandomGen.h/.cxx: This code synchornises the GENIE and PYTHIA random number seeds. It is not PYTHIA8 ready. PYTHIA6 header file and call to SetMRPY() is not protected within an an #ifdef \_\_GENIE_PYTHIA6_ENABLED\_\_ #endif block. There is no equivalent PYTHIA8 codes. (Should this class be PYTHIA8 ready as part of the previous development?)
 
- - Physics/HELepton/EventGen/GLRESGenerator.h/.cxx
+ - Physics/Decay/PythiaDecayer.h/.cxx: In GENIE, all particles other baryon resonances are decayed using this code. Work will proceed along the lines of the previous hadronization development. PythiaDecayer will be renamed to Pythia6Decayer2022. An equivalent Pythia8Decayer2022 will be added. Common parts of the code that do not depend on the specifics of PYTHIA6 or PYTHIA8, will be factored out in a PythiaBaseDecayer2022. Both Pythia6Decayer2022 and Pythia8Decayer2022 will inherit from PythiaBaseDecayer2022.
 
- - Physics/HELepton/EventGen/PhotonCOHGenerator.h/.cxx
+ - Physics/Hadronization/AGCharm2019.h./.cxx: This is the Andreopoulos-Gallagher (AG) charm hadronization model in GENIE. The leading charm hadron is produced using input charm fractions and fragmentation functions. The remnant (non charm) system is hadronised by PYTHIA. Here, the code hadronizing the remnant system will be factored out. Parts of that code that doesn't depend on the specifics of PYTHIA6 or PYTHIA8 (like the lengthy code for the determination of quark IDs) will be factored out in a new base class: AGCharmPythiaBaseHadro2022. New concrete classes, AGCharmPythia6Hadro2022 and AGCharmPythia8Hadro2022 will inherit from AGCharmPythiaBaseHadro2022 and implement, respectively, the PYTHIA6 and PYTHIA8 specifics. AGCharm2019 will be renamed as AGCharm2022.
 
- - Physics/HELepton/EventGen/PhotonRESGenerator.h/.cxx
 
- - Physics/Hadronization/AGCharm2019.h./.cxx:
+ - Physics/HELepton/EventGen/GLRESGenerator.h/.cxx: Alfonso?
 
- - Physics/Hadronization/LeptoHadronization.h/.cxx:
+ - Physics/HELepton/EventGen/PhotonCOHGenerator.h/.cxx: Alfonso?
+
+ - Physics/HELepton/EventGen/PhotonRESGenerator.h/.cxx: Alfonso?
+
+ - Physics/Hadronization/LeptoHadronization.h/.cxx: Alfonso?
 
 
 
