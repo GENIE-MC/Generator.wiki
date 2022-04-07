@@ -27,11 +27,21 @@ The scope of this project is to interface GENIE with PYTHIA8, as a replacement t
 
 ## Requirements
 
+ - All GENIE codes relying on PYTHIA6 should be maintained, as the PYTHIA6 dependency and support will not be dropped till GENIE v4.0.0
+ - GENIE codes relying on PYTHIA6 should get a PYTHIA8 equivalent.
+ - GENIE codes relying on PYTHIA6 should not give compilation issues, if a user opt to use PYTHIA8 and doesn't provide PYTHIA6. This implies that all PYTHIA6-specific codes are placed within an an #ifdef \_\_GENIE_PYTHIA6_ENABLED\_\_ #endif block. Similarly for codes that rely on PYTHIA8.
+ - It should be possible for a user to build GENIE enabling a) only PYTHIA6, b) only PYTHIA8, and c) both PYTHIA6 and PYTHIA8.
+ - The use of PYTHIA6 or PYTHIA8 should be decided at the level of XML configuration.
+ - Configurations that rely on PYTHIA8 on a built with only PYTHIA6 enabled, should lead to an informative error message on dependencies and should exit graciously. Similarly, for configurations that rely on PYTHIA6 on a built with only PYTHIA8 enabled.
+
 ## Schematic outline of program of work
 
 The following GENIE codes have dependencies on PYTHIA6
 
  - Framework/Numerical/RandomGen.h/.cxx
+
+ - Physics/Hadronization/Pythia6Hadro2019.h/.cxx: 
+   **Ignore**. This was handled in the previous refactoring and PYTHIA8 ready, There is an equivalent Pythia8Hadro2019, and PYTHIA6-specific calls in this class are within an #ifdef \_\_GENIE_PYTHIA6_ENABLED\_\_ #endif block
 
  - Physics/Decay/PythiaDecayer.h/.cxx
 
@@ -42,8 +52,6 @@ The following GENIE codes have dependencies on PYTHIA6
  - Physics/HELepton/EventGen/PhotonRESGenerator.h/.cxx
 
  - Physics/Hadronization/AGCharm2019.h./.cxx:
-
- - Physics/Hadronization/Pythia6Hadro2019.h/.cxx:
 
  - Physics/Hadronization/LeptoHadronization.h/.cxx:
 
