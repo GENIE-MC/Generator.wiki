@@ -15,8 +15,8 @@ Develop a complete simulation of long-lived Heavy Neutral Leptons (HNL) in GENIE
 1. Codes for calculating HNL fluxes, based on a standardised output for neutrino beamline simulations (dk2nu)
 2. Codes for simulating the propagation and decay of HNL to configurable final states
 3. A specialised HNL event generation app with hooks for detector geometry and flux descriptions
-   a. User-input flux description
-   b. User-input ROOT geometry (other formates? gdml, for instance?) 
+   1. User-input flux description
+   2. User-input ROOT geometry (other formates? gdml, for instance?) 
 4. A new section for the Non-Neutrino Event Generation Modes of the GENIE Physics and User Manual
 
 
@@ -45,8 +45,8 @@ Develop a complete simulation of long-lived Heavy Neutral Leptons (HNL) in GENIE
 
 ## Details on validation plan
 1. Test POT map with wide selection of couplings / ROOT geometry files / volumes 
-   a. Ensure output matches analytical calculation for "particle-gun"-like HNL (user-input energy + momentum direction)
-   b. Ensure match for specific flux inputs (i.e. sampled energy + momentum)
+   1. Ensure output matches analytical calculation for "particle-gun"-like HNL (user-input energy + momentum direction)
+   2. Ensure match for specific flux inputs (i.e. sampled energy + momentum)
 2. Flux prediction should be understood / (match literature if using same dk2nu flux files?) - do we want to ask theorists for input? 
 3. Validate HNL decay rates match literature, & that polarisation effects are taken into account correctly
 4. Make sure HNL final state kinematics are sensible for different channels
