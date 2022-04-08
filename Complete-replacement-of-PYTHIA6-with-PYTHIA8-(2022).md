@@ -25,8 +25,8 @@ On completion, PYTHIA8 will be the default included in CMC configurations runnin
 
 ## Milestones
 
-1. 
-2.
+1. Proposal for code refactoring following review of existing GENIE/PYTHIA codes.
+2. 
 3.
 
 ## Requirements
