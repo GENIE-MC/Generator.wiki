@@ -8,7 +8,7 @@ v3.4.0?
 
 ## Scope of project
 
-
+Develop a complete simulation of long-lived Heavy Neutral Leptons (HNL) in GENIE.
 
 ## Deliverables
 
