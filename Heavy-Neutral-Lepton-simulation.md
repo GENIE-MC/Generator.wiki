@@ -12,9 +12,10 @@ Develop a complete simulation of long-lived Heavy Neutral Leptons (HNL) in GENIE
 
 ## Deliverables
 
-1.
-2.
-3.
+1. Codes for calculating HNL fluxes, based on a standardised output for neutrino beamline simulations (dk2nu)
+2. Codes for simulating the propagation and decay of HNL to configurable final states.
+2. A specialised HNL event generation app with hooks for detector geometry and flux descriptions
+3. A new section for the Non-Neutrino Event Generation Modes of the GENIE Physics and User Manual
 
 
 ## Milestones
