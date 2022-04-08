@@ -36,12 +36,15 @@ Develop a complete simulation of long-lived Heavy Neutral Leptons (HNL) in GENIE
 
 ## Documentation and publications
 
+ - Contribution to the GENIE User and Physics manual
+ -
 
 ## Anticipated review points
 
 
 ## Dependencies with other projects
 
+N/A
 
 ## References
 
