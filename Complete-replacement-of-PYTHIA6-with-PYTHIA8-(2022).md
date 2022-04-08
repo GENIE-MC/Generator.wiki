@@ -16,14 +16,16 @@ On completion, PYTHIA8 will be the default included in CMC configurations runnin
 
 ## Deliverables
 
-1.
-2.
-3.
+1. PYTHIA8 alternatives to all GENIE/PYTHIA6 interface codes that lack one.
+2. Refactored GENIE/PYTHIA interfaces: Codes that include PYTHIA6 or PYTHIA8 calls will be factored out and made interchangeable, while all code that does not depend on a specific version will be factored out and reused by both versions.
+3. Updated configurations allowing consistent use of either the PYTHIA6 or PYTHIA8 version in all GENIE CMCs.
+4. Demonstrate that refactoring had no impact on current GENIE/PYTHIA6 predictions.
+5. Demonstrate that GENIE/PYTHIA8 predictions are identical to GENIE/PYTHIA6 ones, for identical configurations.
 
 
 ## Milestones
 
-1.
+1. 
 2.
 3.
 
