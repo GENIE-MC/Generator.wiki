@@ -12,7 +12,10 @@ Develop a complete simulation of long-lived Heavy Neutral Leptons (HNL) in GENIE
 2. Codes for simulating the propagation and decay of HNL to configurable final states
 3. A specialised HNL event generation app with hooks for detector geometry and flux descriptions
    + User-input flux description
-   + User-input ROOT geometry (other formates? gdml, for instance?) 
+      - Flux in histograms
+      - Flux in tuples (dk2nu-like)
+      - Other flux formats? 
+   + User-input ROOT geometry (other formats? gdml, for instance?) 
 4. A new section for the Non-Neutrino Event Generation Modes of the GENIE Physics and User Manual
 
 ** Milestones
@@ -27,9 +30,10 @@ Develop a complete simulation of long-lived Heavy Neutral Leptons (HNL) in GENIE
 
 ** Schematic outline of program of work
 1. Framework consolidation - pass as many physics variables (such as HNL parameter space & Dirac vs Majorana nature) to user, allow user-input detector geometry, user input fluxes
-2. POT counting: maps N(HNL events in channel) |--> N'(exp. POT delivered)
-3. Flux generation - implementation of dk2nu ==> flux (should this be separate app?)
-4. HNL polarisation effects
+2. POT counting: ~maps N(HNL events in channel) |--> N'(exp. POT delivered)~ writes weight = POT expected for event
+3. Flux generation - implementation of dk2nu ==> flux
+   + Currently flux prediction requires dk2nu ==> flat ROOT trees ==> flux
+4. HNL polarisation effects with hook for switching on or off (user may have unpolarised HNL beam)
 5. Majorana HNL implementation
 6. Heavy HNL - this is going to need a custom flux calculation for heavy particles such as Ds that can decay into HNL with M > m_K+. These are important for probing channels that contain tau in final state
 7. Multi-HNL hypothesis - see [[https://arxiv.org/abs/2107.12980][the relevant paper]]
@@ -38,9 +42,14 @@ Develop a complete simulation of long-lived Heavy Neutral Leptons (HNL) in GENIE
 1. Test POT map with wide selection of couplings / ROOT geometry files / volumes 
    + Ensure output matches analytical calculation for "particle-gun"-like HNL (user-input energy + momentum direction)
    + Ensure match for specific flux inputs (i.e. sampled energy + momentum)
-2. Flux prediction should be understood / (match literature if using same dk2nu flux files?) - do we want to ask theorists for input? 
-3. Validate HNL decay rates match literature, & that polarisation effects are taken into account correctly
+2. Flux prediction should be understood / (match literature if using same dk2nu flux files?) - do we want to ask theorists for input?
+   + Energy spectrum weighted for HNL collimation efffect <==> acceptance increase
+   + Production point
+   + User <--> beam transformation
+   + HNL production rates per parent
+3. Validate HNL decay rates match literature, (& that polarisation effects are taken into account correctly depending on user hook)
 4. Make sure HNL final state kinematics are sensible for different channels
+5. Validate geometry integration for decay-in-flight weight calculation
 
 ** Documentation and publications
  - Contribution to the GENIE User and Physics manual
