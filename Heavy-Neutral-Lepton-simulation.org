@@ -35,6 +35,7 @@ HNL generation package is standalone - just enable it in =configure= and go.
 5. Majorana HNL implementation
 6. Polarisation effect inclusion for two- and three- body decays of HNL.
 7. Heavy HNL - this is going to need a custom flux calculation for heavy particles such as Ds that can decay into HNL with M > m_K+. These are important for probing channels that contain tau in final state
+8. Multiple Lagrangians and their associated decay widths. TBD.
 8. Multi-HNL hypothesis - see [[https://arxiv.org/abs/2107.12980][the relevant paper]]
 
 ** Details on validation plan
