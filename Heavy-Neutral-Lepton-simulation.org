@@ -24,9 +24,7 @@ Develop a complete simulation of long-lived Heavy Neutral Leptons (HNL) in GENIE
 3. Implementation of polarisation
 
 ** Requirements
-1. HNL generation package should be standalone - just enable it in =configure= and go.
-2. As much physics input as possible should be accessible through user config
-3. Accordingly, the code/logs should be transparent enough for user to understand exactly how their physics input impacts the simulation output.
+HNL generation package is standalone - just enable it in =configure= and go.
 
 ** Schematic outline of program of work
 1. Framework consolidation - pass as many physics variables (such as HNL parameter space & Dirac vs Majorana nature) to user, allow user-input detector geometry, user input fluxes
